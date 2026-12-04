@@ -1,4 +1,4 @@
 project: oss-hw2-1098
 owner: baekchanyeol
-status: draft
+status: feature-1098
 
