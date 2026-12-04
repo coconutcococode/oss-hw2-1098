@@ -1,4 +1,4 @@
 project: oss-hw2-1098
 owner: baekchanyeol
-status: main-baekchanyeol
+status: merged-1098 by baekchanyeol
 
